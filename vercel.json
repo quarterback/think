@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/(.*)", "destination": "https://ronbronson.design/", "permanent": true }
+    { "source": "/(.*)", "destination": "https://ronbronson.design/", "permanent": false }
   ]
 }
